@@ -1,0 +1,2347 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Znar F. Edo | Medical Education Platform – Nutrition Science</title>
+<meta name="keywords" content="obesity, السمنة, BMI, nutrition science, medical education, weight management, Znar F. Edo">
+
+<meta name="description" content="Znar F. Edo is a modern medical educational platform providing scientific medical information, nutrition knowledge, laboratory analysis education, fitness guidance, and healthy lifestyle awareness.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+/* ===== LIGHT MODE ===== */
+--bg:#f5f7fb;
+--card:#ffffff;
+--text:#0f172a;
+--muted:#64748b;
+
+/* medical blue */
+--primary:#1e88e5;
+--primary2:#42a5f5;
+
+/* soft gray */
+--gray:#94a3b8;
+--border:#e2e8f0;
+
+/* glow */
+--glow:rgba(30,136,229,0.25);
+
+/* aliases for existing components */
+--bg2:#eaf2ff;
+--sub:var(--muted);
+--main:var(--primary);
+--main2:var(--primary2);
+--shadow:0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+/* ===== DARK MODE ===== */
+body.dark{
+
+--bg:#0b1220;
+--card:#0f172a;
+--text:#e2e8f0;
+--muted:#94a3b8;
+
+/* deep medical blue */
+--primary:#3b82f6;
+--primary2:#60a5fa;
+
+/* gray balance */
+--gray:#64748b;
+--border:#1f2937;
+
+/* glow */
+--glow:rgba(59,130,246,0.25);
+
+/* aliases for existing components */
+--bg2:#0f172a;
+--sub:var(--muted);
+--main:var(--primary);
+--main2:var(--primary2);
+--shadow:0 15px 40px var(--glow);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,var(--bg),var(--bg2));
+color:var(--text);
+overflow-x:hidden;
+transition:0.4s;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:radial-gradient(circle,var(--main),transparent 70%);
+top:-250px;
+right:-250px;
+opacity:0.12;
+pointer-events:none;
+z-index:-1;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(12px);
+background:rgba(0,0,0,0.12);
+border-bottom:1px solid var(--border);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+background:linear-gradient(to right,var(--main),var(--main2));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav{
+display:flex;
+gap:30px;
+align-items:center;
+}
+
+nav a{
+text-decoration:none;
+color:var(--text);
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--main2);
+}
+
+.actions{
+display:flex;
+gap:12px;
+}
+
+.btn-small{
+padding:10px 16px;
+border:none;
+border-radius:12px;
+background:var(--card);
+color:var(--text);
+cursor:pointer;
+backdrop-filter:blur(10px);
+border:1px solid var(--border);
+transition:0.3s;
+}
+
+.btn-small:hover{
+transform:translateY(-2px);
+background:rgba(255,255,255,0.12);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+    background:transparent;
+    color:var(--text);
+    text-align:center;
+}
+
+.hero-content{
+    max-width:850px;
+    animation:fadeUp 1s ease;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+    color:var(--main);
+    letter-spacing:2px;
+}
+
+.hero h1 span{
+    background:linear-gradient(to right,var(--main),var(--main2));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.intro{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:25px;
+    color:var(--sub);
+}
+
+.about-me,
+.mission{
+    font-size:18px;
+    line-height:1.9;
+    color:var(--sub);
+    margin-bottom:20px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 32px;
+    background:var(--main);
+    color:var(--bg);
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.hero-image{
+flex:1;
+display:flex;
+justify-content:center;
+animation:float 5s ease-in-out infinite;
+}
+
+.image-box{
+width:460px;
+height:500px;
+background:var(--card);
+border-radius:35px;
+border:1px solid var(--border);
+backdrop-filter:blur(14px);
+overflow:hidden;
+box-shadow:var(--shadow);
+}
+
+.image-box img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.section-title span{
+color:var(--main2);
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about-card{
+background:var(--card);
+padding:40px;
+border-radius:28px;
+border:1px solid var(--border);
+backdrop-filter:blur(12px);
+box-shadow:var(--shadow);
+}
+
+.about-card p{
+line-height:2;
+color:var(--sub);
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:18px;
+margin-top:30px;
+}
+
+.skill{
+padding:24px 20px 20px;
+background:rgba(255,255,255,0.04);
+border-radius:22px;
+border:1px solid var(--border);
+transition:transform 0.3s,border-color 0.3s,box-shadow 0.3s;
+position:relative;
+overflow:hidden;
+}
+
+.skill::after{
+content:"";
+position:absolute;
+bottom:0;left:0;
+width:0%;height:3px;
+background:linear-gradient(to right,var(--main),var(--main2));
+transition:width 0.4s ease;
+border-radius:0 0 22px 22px;
+}
+
+.skill:hover{
+transform:translateY(-7px);
+border-color:rgba(60,197,255,0.4);
+box-shadow:0 14px 40px rgba(60,197,255,0.14);
+}
+
+.skill:hover::after{
+width:100%;
+}
+
+.skill-icon{
+font-size:32px;
+display:block;
+margin-bottom:12px;
+filter:drop-shadow(0 0 8px rgba(60,197,255,0.5));
+}
+
+.skill-title{
+font-size:14px;
+font-weight:700;
+color:var(--text);
+margin-bottom:5px;
+letter-spacing:0.3px;
+}
+
+.skill-label{
+font-size:11px;
+color:var(--main2);
+font-weight:600;
+letter-spacing:1px;
+text-transform:uppercase;
+}
+
+/* ===== LATEST ARTICLES ===== */
+.articles{
+    padding:100px 40px;
+    background:transparent;
+    color:var(--text);
+    text-align:center;
+}
+
+.articles h2{
+    font-size:42px;
+    margin-bottom:50px;
+    color:var(--main);
+}
+
+.articles-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:var(--card);
+    width:320px;
+    border-radius:18px;
+    border:1px solid var(--border);
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:var(--shadow);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:20px 0 10px;
+    color:var(--text);
+}
+
+.card p{
+    padding:0 20px;
+    color:var(--sub);
+    line-height:1.7;
+    font-size:15px;
+}
+
+.card a{
+    display:inline-block;
+    margin:20px;
+    padding:10px 20px;
+    background:var(--main);
+    color:var(--bg);
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.contact-box{
+background:var(--card);
+padding:50px;
+border-radius:30px;
+border:1px solid var(--border);
+text-align:center;
+backdrop-filter:blur(12px);
+}
+
+.socials{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.socials a{
+padding:15px 28px;
+border-radius:16px;
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:0.3s;
+}
+
+.whatsapp{
+background:#18c964;
+}
+
+.instagram{
+background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+}
+
+.socials a:hover{
+transform:translateY(-4px);
+}
+
+footer{
+padding:35px;
+text-align:center;
+color:var(--sub);
+border-top:1px solid var(--border);
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* ===== NUTRITION SCIENCE / ARTICLE STYLES ===== */
+
+#nutrition{
+background:transparent;
+}
+
+.nutrition-header{
+text-align:center;
+margin-bottom:50px;
+}
+
+/* --- Topic Cards Grid --- */
+.topics-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+margin-bottom:40px;
+}
+
+.topic-card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:22px;
+padding:32px 28px;
+cursor:pointer;
+backdrop-filter:blur(14px);
+box-shadow:var(--shadow);
+transition:transform 0.3s,border-color 0.3s,box-shadow 0.3s;
+position:relative;
+overflow:hidden;
+}
+
+.topic-card::before{
+content:"";
+position:absolute;
+top:0;left:0;right:0;bottom:0;
+background:linear-gradient(135deg,rgba(60,197,255,0.07),transparent);
+opacity:0;
+transition:opacity 0.3s;
+}
+
+.topic-card:hover{
+transform:translateY(-6px);
+border-color:var(--main);
+box-shadow:0 16px 50px rgba(60,197,255,0.18);
+}
+
+.topic-card:hover::before{opacity:1;}
+
+.topic-icon{
+font-size:36px;
+margin-bottom:14px;
+display:block;
+}
+
+.topic-tag{
+display:inline-block;
+padding:4px 12px;
+border-radius:20px;
+background:rgba(60,197,255,0.15);
+border:1px solid rgba(60,197,255,0.3);
+color:var(--main2);
+font-size:11px;
+font-weight:600;
+letter-spacing:0.5px;
+margin-bottom:12px;
+}
+
+.topic-card h3{
+font-size:20px;
+font-weight:700;
+color:var(--text);
+margin-bottom:10px;
+line-height:1.3;
+}
+
+.topic-card p{
+color:var(--sub);
+font-size:14px;
+line-height:1.7;
+margin-bottom:18px;
+}
+
+.topic-read-btn{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:9px 18px;
+border-radius:12px;
+background:linear-gradient(135deg,var(--main),var(--main2));
+color:white;
+font-size:13px;
+font-weight:600;
+border:none;
+cursor:pointer;
+transition:opacity 0.2s;
+}
+
+.topic-read-btn:hover{opacity:0.88;}
+
+/* --- Article Panel (expanded) --- */
+.article-panel{
+max-width:920px;
+margin:0 auto;
+display:none;
+animation:panelIn 0.4s ease;
+}
+
+.article-panel.open{
+display:block;
+}
+
+@keyframes panelIn{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.panel-back-btn{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:10px 20px;
+border-radius:12px;
+border:1px solid var(--border);
+background:var(--card);
+color:var(--text);
+font-size:14px;
+font-weight:600;
+cursor:pointer;
+backdrop-filter:blur(10px);
+margin-bottom:28px;
+transition:0.3s;
+}
+
+.panel-back-btn:hover{
+border-color:var(--main);
+color:var(--main2);
+transform:translateX(-4px);
+}
+
+.nutrition-header .badge{
+display:inline-block;
+padding:6px 18px;
+border-radius:30px;
+background:linear-gradient(135deg,var(--main),var(--main2));
+color:white;
+font-size:13px;
+font-weight:600;
+letter-spacing:1px;
+margin-bottom:15px;
+}
+
+.article-card{
+width:100%;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:28px;
+backdrop-filter:blur(16px);
+box-shadow:var(--shadow);
+overflow:hidden;
+}
+
+.article-cover{
+width:100%;
+height:320px;
+object-fit:cover;
+display:block;
+}
+
+.article-body{
+padding:45px;
+}
+
+.article-tag{
+display:inline-block;
+padding:5px 14px;
+border-radius:20px;
+background:rgba(60,197,255,0.15);
+border:1px solid rgba(60,197,255,0.3);
+color:var(--main2);
+font-size:12px;
+font-weight:600;
+letter-spacing:0.5px;
+margin-bottom:18px;
+}
+
+.article-title-main{
+font-size:38px;
+font-weight:700;
+line-height:1.2;
+margin-bottom:12px;
+background:linear-gradient(to right,var(--main),var(--main2));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.article-meta{
+color:var(--sub);
+font-size:14px;
+margin-bottom:28px;
+padding-bottom:28px;
+border-bottom:1px solid var(--border);
+}
+
+.article-intro-text{
+font-size:17px;
+line-height:1.9;
+color:var(--sub);
+margin-bottom:32px;
+}
+
+.article-body h2{
+font-size:22px;
+font-weight:600;
+color:var(--main2);
+margin:35px 0 12px;
+padding-bottom:8px;
+border-bottom:1px solid var(--border);
+}
+
+.article-body h3{
+font-size:17px;
+font-weight:600;
+color:var(--text);
+margin:22px 0 8px;
+padding-left:12px;
+border-left:3px solid var(--main);
+}
+
+.article-body p{
+color:var(--sub);
+line-height:1.85;
+margin-bottom:14px;
+}
+
+.article-body ul{
+list-style:none;
+padding:0;
+margin:10px 0 20px;
+}
+
+.article-body ul li{
+color:var(--sub);
+padding:7px 0 7px 24px;
+position:relative;
+border-bottom:1px solid var(--border);
+line-height:1.7;
+}
+
+.article-body ul li::before{
+content:"→";
+position:absolute;
+left:0;
+color:var(--main);
+font-weight:700;
+}
+
+.bmi-box{
+background:linear-gradient(135deg,rgba(60,197,255,0.1),rgba(101,240,255,0.08));
+border:1px solid rgba(60,197,255,0.3);
+border-radius:16px;
+padding:24px 28px;
+margin:22px 0;
+}
+
+.bmi-box h3{
+border-left:none;
+padding-left:0;
+color:var(--main2);
+font-size:16px;
+margin-bottom:12px;
+}
+
+.bmi-formula{
+font-size:22px;
+font-weight:700;
+color:var(--text);
+text-align:center;
+padding:14px;
+background:rgba(0,0,0,0.2);
+border-radius:10px;
+letter-spacing:1px;
+}
+
+.bmi-formula sup{
+font-size:14px;
+}
+
+.bmi-table{
+width:100%;
+border-collapse:collapse;
+margin-top:16px;
+}
+
+.bmi-table th{
+background:rgba(60,197,255,0.15);
+color:var(--main2);
+padding:10px 16px;
+text-align:left;
+font-size:14px;
+font-weight:600;
+}
+
+.bmi-table td{
+padding:10px 16px;
+color:var(--sub);
+font-size:14px;
+border-bottom:1px solid var(--border);
+}
+
+.bmi-table tr:last-child td{
+border-bottom:none;
+}
+
+.arabic-block{
+direction:rtl;
+text-align:right;
+font-family:'Cairo','Poppins',sans-serif;
+background:rgba(255,255,255,0.03);
+border:1px solid var(--border);
+border-radius:14px;
+padding:22px 26px;
+margin:20px 0;
+}
+
+.arabic-block h4{
+color:var(--main2);
+margin-bottom:10px;
+font-size:16px;
+}
+
+.arabic-block p, .arabic-block li{
+color:var(--sub);
+font-size:15px;
+line-height:2;
+}
+
+.risk-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:14px;
+margin:16px 0;
+}
+
+.risk-item{
+background:rgba(255,255,255,0.04);
+border:1px solid var(--border);
+border-radius:12px;
+padding:16px;
+text-align:center;
+color:var(--sub);
+font-size:14px;
+transition:0.3s;
+}
+
+.risk-item:hover{
+transform:translateY(-4px);
+border-color:var(--main);
+color:var(--text);
+}
+
+.risk-item .risk-icon{
+font-size:26px;
+display:block;
+margin-bottom:8px;
+}
+
+.treatment-steps{
+counter-reset:step;
+list-style:none;
+padding:0;
+}
+
+.treatment-steps li{
+counter-increment:step;
+position:relative;
+padding:16px 16px 16px 55px;
+margin-bottom:12px;
+background:rgba(255,255,255,0.03);
+border-radius:12px;
+border:1px solid var(--border);
+color:var(--sub);
+line-height:1.7;
+}
+
+.treatment-steps li::before{
+content:counter(step);
+position:absolute;
+left:16px;
+top:50%;
+transform:translateY(-50%);
+width:28px;
+height:28px;
+border-radius:50%;
+background:linear-gradient(135deg,var(--main),var(--main2));
+color:white;
+font-weight:700;
+font-size:13px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.conclusion-box{
+background:linear-gradient(135deg,rgba(60,197,255,0.08),rgba(101,240,255,0.05));
+border:1px solid rgba(60,197,255,0.25);
+border-radius:16px;
+padding:28px;
+margin:30px 0;
+}
+
+.conclusion-box p{
+color:var(--text);
+font-size:16px;
+line-height:1.9;
+margin:0;
+}
+
+.references-list{
+list-style:none;
+padding:0;
+}
+
+.references-list li{
+margin-bottom:10px;
+}
+
+.references-list a{
+color:var(--main);
+text-decoration:none;
+font-size:14px;
+transition:0.2s;
+}
+
+.references-list a:hover{
+color:var(--main2);
+text-decoration:underline;
+}
+
+/* ===== END ARTICLE STYLES ===== */
+
+@media(max-width:950px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero-text h1{
+font-size:50px;
+}
+
+nav{
+display:none;
+}
+
+.article-title-main{
+font-size:28px;
+}
+
+.article-body{
+padding:28px 22px;
+}
+
+.article-cover{
+height:220px;
+}
+
+.risk-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* smooth text change like global apps */
+body{
+    transition:0.4s ease;
+}
+
+.fade{
+    opacity:0.3;
+    transition:0.3s;
+}
+
+#langSwitch{
+    padding:10px 14px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    color:white;
+    background:linear-gradient(135deg,#00ffd5,#3b82f6);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+#langSwitch:hover{
+    transform:scale(1.05);
+}
+
+/* ===== ECG REALISTIC LINE ===== */
+.ecg-bar{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:200%;
+    height:2px;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        var(--main),
+        transparent
+    );
+    opacity:0.6;
+    animation:move 3s linear infinite;
+    z-index: 1000;
+}
+
+@keyframes move{
+    from{transform:translateX(0)}
+    to{transform:translateX(-50%)}
+}
+
+/* ===== NEW MEDICAL UI STYLES ===== */
+/* ===== GLOBAL BACKGROUND ===== */
+body{
+    background:linear-gradient(135deg,var(--bg),var(--bg2));
+    color:var(--text);
+    transition:0.5s;
+}
+
+/* ===== CARDS (medical glass style) ===== */
+.card, .or-article, .article{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+/* hover luxury */
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 40px var(--glow);
+}
+
+/* ===== HEADINGS ===== */
+h1,h2,h3{
+    color:var(--text);
+}
+
+/* ===== LINKS / ACCENTS ===== */
+a{
+    color:var(--primary);
+}
+
+a:hover{
+    color:var(--primary2);
+}
+
+/* ===== BUTTONS ===== */
+button{
+    background:linear-gradient(135deg,var(--primary),var(--primary2));
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:10px 14px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 25px var(--glow);
+}
+
+/* ===== TAGS (medical labels) ===== */
+.tag{
+    background:rgba(59,130,246,0.1);
+    color:var(--primary);
+    padding:4px 10px;
+    border-radius:8px;
+    font-size:12px;
+}
+
+/* ===== INPUTS ===== */
+input{
+    border:1px solid var(--border);
+    padding:10px;
+    border-radius:10px;
+    outline:none;
+}
+
+input:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 10px var(--glow);
+}
+
+/* ===== RESPONSIVE DESIGN (TABLETS & PHONES) ===== */
+html, body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .hero {
+        padding: 120px 5% 40px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .image-box {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        aspect-ratio: 4/5;
+        margin: 0 auto;
+    }
+
+    .about-card, .contact-box {
+        padding: 25px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .articles h2 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .articles-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .bmi-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .article-cover {
+        height: 200px;
+    }
+
+    .article-body {
+        padding: 25px 20px;
+    }
+
+    .risk-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .actions {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 150px 5% 40px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+        margin-left: 0;
+        margin-right: 0;
+        box-sizing: border-box;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .socials {
+        flex-direction: column;
+    }
+
+    .socials a {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .risk-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .bmi-formula {
+        font-size: 16px;
+    }
+
+    .article-title-main {
+        font-size: 22px;
+    }
+    
+    .contact-box {
+        padding: 20px;
+    }
+}
+
+/* ===== CBC CONTENT & INTERACTIVE STYLES ===== */
+.cbc-table-container {
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+.cbc-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+}
+.cbc-table th {
+    background: linear-gradient(135deg, var(--primary), var(--primary2));
+    color: white;
+    padding: 14px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: start;
+}
+body.dark .cbc-table th {
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+.cbc-table td {
+    padding: 12px 18px;
+    font-size: 14px;
+    color: var(--sub);
+    border-bottom: 1px solid var(--border);
+    text-align: start;
+}
+.cbc-table tr:last-child td {
+    border-bottom: none;
+}
+.cbc-table tr:hover td {
+    background: rgba(59,130,246,0.03);
+    color: var(--text);
+}
+.cbc-badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+}
+.cbc-badge.normal {
+    background: rgba(16,185,129,0.15);
+    color: #10b981;
+}
+.cbc-badge.low {
+    background: rgba(245,158,11,0.15);
+    color: #f59e0b;
+}
+.cbc-badge.high {
+    background: rgba(239,68,68,0.15);
+    color: #ef4444;
+}
+
+/* Infographic styling */
+.cbc-infographic-container {
+    margin: 30px 0;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+.cbc-infographic-container:hover {
+    transform: scale(1.02);
+}
+.cbc-infographic-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Lab Report styling */
+.lab-report {
+    background: var(--card);
+    border: 2px dashed var(--gray);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 25px 0;
+    font-family: monospace, Courier, monospace;
+}
+.lab-report-header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text);
+}
+.lab-report-title {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+.lab-report-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted var(--border);
+    font-size: 14px;
+}
+.lab-report-row:last-child {
+    border-bottom: none;
+}
+.lab-report-row span.name {
+    color: var(--text);
+    font-weight: bold;
+    text-align: start;
+}
+.lab-report-row span.val {
+    color: var(--text);
+}
+.lab-report-row span.ref {
+    color: var(--muted);
+}
+.lab-report-diagnosis {
+    margin-top: 20px;
+    padding: 12px;
+    background: rgba(239,68,68,0.08);
+    border: 1px solid rgba(239,68,68,0.2);
+    border-radius: 8px;
+    text-align: center;
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* Code box */
+.code-box {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-family: Consolas, Monaco, 'Andale Mono', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    margin: 20px 0;
+    direction: ltr;
+    text-align: left;
+}
+
+/* Interactive Analyzer */
+.cbc-analyzer {
+    background: linear-gradient(135deg, rgba(30,136,229,0.04), rgba(66,165,245,0.08));
+    border: 1px solid rgba(30,136,229,0.2);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 35px 0;
+}
+.cbc-analyzer h3 {
+    margin-top: 0 !important;
+    border-left: none !important;
+    padding-left: 0 !important;
+    color: var(--primary) !important;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.cbc-inputs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.cbc-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.cbc-input-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    text-align: start;
+}
+.cbc-input-group select, .cbc-input-group input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+.cbc-input-group select:focus, .cbc-input-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 8px var(--glow);
+}
+.cbc-btn-analyze {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    background: linear-gradient(135deg, var(--primary), var(--primary2));
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+.cbc-btn-analyze:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--glow);
+}
+.cbc-results-panel {
+    margin-top: 25px;
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: none;
+}
+.cbc-results-panel.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+.cbc-result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+.cbc-result-item:last-child {
+    border-bottom: none;
+}
+.cbc-result-item span.label {
+    font-weight: bold;
+    color: var(--text);
+    text-align: start;
+}
+.cbc-result-summary {
+    margin-top: 20px;
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+.cbc-result-summary.normal {
+    background: rgba(16,185,129,0.1);
+    color: #10b981;
+    border: 1px solid rgba(16,185,129,0.2);
+}
+.cbc-result-summary.abnormal {
+    background: rgba(239,68,68,0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239,68,68,0.2);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Znar F. Edo</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#articles">Articles</a>
+<a href="#nutrition" id="nutr-nav">Nutrition Science</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="actions">
+
+<button class="btn-small" id="modeSwitch">
+Dark Mode
+</button>
+
+<button id="langSwitch">
+EN
+</button>
+
+</div>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1 id="title" data-en="Welcome to Z-Medix" data-ar="مرحباً بكم في Z-Medix">Welcome to Z-Medix</h1>
+
+<p class="intro" id="desc" data-en="Medical education platform for health, nutrition, fitness, and laboratory science." data-ar="منصة طبية للتثقيف الصحي والتغذية والرياضة وعلوم المختبرات الطبية.">
+Medical education platform for health, nutrition, fitness, and laboratory science.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#about" class="btn">
+Explore More
+</a>
+
+<a href="#nutrition" class="btn">
+Scientific Research
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<div class="image-box">
+
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">
+About <span>Me</span>
+</h2>
+
+<div class="about">
+
+<div class="about-card">
+
+<div id="about-text">
+<p class="about-me" data-en="I’m Znar, a first-year Medical Laboratory Analysis student at Cihan University with experience in nutrition and fitness." data-ar="أنا زنار، طالب مرحلة أولى في قسم التحليلات المرضية بجامعة جيهان ولدي خبرة في التغذية والتمارين الرياضية.">
+I’m Znar, a first-year Medical Laboratory Analysis student at Cihan University with experience in nutrition and fitness.
+</p>
+</div>
+
+</div>
+
+<div class="skills">
+
+  <div class="skill">
+    <span class="skill-icon">🧪</span>
+    <div class="skill-title">Laboratory Analysis</div>
+    <div class="skill-label">Specialty</div>
+  </div>
+
+  <div class="skill">
+    <span class="skill-icon">🥗</span>
+    <div class="skill-title">Nutrition Science</div>
+    <div class="skill-label">Specialty</div>
+  </div>
+
+  <div class="skill">
+    <span class="skill-icon">💪</span>
+    <div class="skill-title">Fitness &amp; Exercise</div>
+    <div class="skill-label">Specialty</div>
+  </div>
+
+  <div class="skill">
+    <span class="skill-icon">🩺</span>
+    <div class="skill-title">Health Awareness</div>
+    <div class="skill-label">Specialty</div>
+  </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== LATEST ARTICLES SECTION ===== -->
+<section class="articles" id="articles">
+
+    <h2 id="articles-title" data-en="Latest Articles" data-ar="آخر المقالات">Latest Articles</h2>
+
+    <div class="articles-container">
+
+        <div class="card">
+            <img src="obesity.jpg" alt="Obesity" onerror="this.src='https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80'">
+            <h3 id="card1-title" data-en="Understanding Obesity" data-ar="فهم السمنة">Understanding Obesity</h3>
+            <p id="card1-desc" data-en="Learn the scientific causes of obesity and healthy ways to manage it." data-ar="تعرف على الأسباب العلمية للسمنة وطرق التحكم بها صحياً.">
+                Learn the scientific causes of obesity and healthy ways to manage it.
+            </p>
+            <a href="javascript:void(0)" onclick="openArticle('obesity')" class="read-more-btn" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+        </div>
+
+        <div class="card">
+            <img src="cbc.jpg" alt="CBC Test" onerror="this.src='https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&q=80'">
+            <h3 id="card2-title" data-en="Complete Blood Count (CBC)" data-ar="تعداد الدم الكامل (CBC)">Complete Blood Count (CBC)</h3>
+            <p id="card2-desc" data-en="Learn about CBC components, normal ranges, and clinical result analysis." data-ar="تعرف على مكونات فحص CBC، المعدلات الطبيعية، وتفسير النتائج السريرية.">
+                Learn about CBC components, normal ranges, and clinical result analysis.
+            </p>
+            <a href="javascript:void(0)" onclick="openArticle('cbc')" class="read-more-btn" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+        </div>
+
+        <div class="card">
+            <img src="nutrition.jpg" alt="Nutrition" onerror="this.src='https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80'">
+            <h3 id="card3-title" data-en="Healthy Nutrition" data-ar="التغذية الصحية">Healthy Nutrition</h3>
+            <p id="card3-desc" data-en="Balanced nutrition improves energy and overall health." data-ar="التغذية المتوازنة تساعد على تحسين الصحة والطاقة.">
+                Balanced nutrition improves energy and overall health.
+            </p>
+            <a href="#" class="read-more-btn" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== NUTRITION SCIENCE SECTION ===== -->
+<section id="nutrition">
+
+<div class="nutrition-header">
+  <div class="badge" id="nutr-badge" data-en="🥗 NUTRITION SCIENCE" data-ar="🥗 علم التغذية">🥗 NUTRITION SCIENCE</div>
+  <h2 class="section-title" id="nutr-title" data-en="Scientific <span>Articles</span>" data-ar="مقالات <span>علمية</span>">Scientific <span>Articles</span></h2>
+  <p style="color:var(--sub);max-width:600px;margin:0 auto;" id="nutr-sub" data-en="Evidence-based medical content on nutrition, metabolism, and clinical dietetics." data-ar="محتوى طبي علمي في مجال التغذية والأيض والتغذية الإكلينيكية.">Evidence-based medical content on nutrition, metabolism, and clinical dietetics.</p>
+</div>
+
+<!-- TOPIC CARDS GRID -->
+<div class="topics-grid" id="topics-grid">
+
+  <div class="topic-card" onclick="openArticle('obesity')">
+    <span class="topic-icon">🏋️</span>
+    <span class="topic-tag" id="card-tag-obesity" data-en="📋 Nutrition &amp; Metabolism" data-ar="📋 التغذية والأيض">📋 Nutrition &amp; Metabolism</span>
+    <h3 id="card-title-obesity" data-en="Obesity (السمنة)" data-ar="السمنة (Obesity)">Obesity (السمنة)</h3>
+    <p id="card-desc-obesity" data-en="A comprehensive bilingual guide on obesity — causes, hormonal factors, BMI classification, health risks, and evidence-based treatment strategies." data-ar="دليل شامل ثنائي اللغة حول السمنة — الأسباب، العوامل الهرمونية، تصنيف مؤشر كتلة الجسم، المخاطر الصحية، واستراتيجيات العلاج.">A comprehensive bilingual guide on obesity — causes, hormonal factors, BMI classification, health risks, and evidence-based treatment strategies.</p>
+    <button class="topic-read-btn">📖 <span id="card-btn-obesity" data-en="Read Article" data-ar="اقرأ المقال">Read Article</span> →</button>
+  </div>
+
+  <div class="topic-card" onclick="openArticle('cbc')">
+    <span class="topic-icon">🩸</span>
+    <span class="topic-tag" id="card-tag-cbc" data-en="🧪 Laboratory Analysis" data-ar="🧪 التحليلات المرضية">🧪 Laboratory Analysis</span>
+    <h3 id="card-title-cbc" data-en="Complete Blood Count (CBC)" data-ar="تعداد الدم الكامل (CBC)">Complete Blood Count (CBC)</h3>
+    <p id="card-desc-cbc" data-en="A detailed guide to CBC – components (RBC, Hb, WBC, PLT, etc.), normal ranges, results interpretation, and clinical cases." data-ar="دليل تفصيلي لفحص تعداد الدم الكامل (CBC) – المكونات، المعدلات الطبيعية، تفسير النتائج، وحالات سريرية.">A detailed guide to CBC – components (RBC, Hb, WBC, PLT, etc.), normal ranges, results interpretation, and clinical cases.</p>
+    <button class="topic-read-btn">📖 <span id="card-btn-cbc" data-en="Read Article" data-ar="اقرأ المقال">Read Article</span> →</button>
+  </div>
+
+</div>
+
+<!-- ARTICLE PANEL (hidden by default) -->
+<div class="article-panel" id="panel-obesity">
+
+  <button class="panel-back-btn" onclick="closeArticle('obesity')">← <span id="back-btn-obesity" data-en="Back to Articles" data-ar="العودة إلى المقالات">Back to Articles</span></button>
+
+  <article class="article-card" itemscope itemtype="https://schema.org/MedicalWebPage">
+
+  <img
+    class="article-cover"
+    src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop"
+    alt="Healthy nutrition and obesity management – Znar F. Edo"
+    loading="lazy"
+  >
+
+  <div class="article-body">
+
+    <span class="article-tag" id="nutr-tag" data-en="📋 Nutrition &amp; Metabolism" data-ar="📋 التغذية والأيض">📋 Nutrition &amp; Metabolism</span>
+
+    <h1 class="article-title-main" itemprop="name">Obesity (السمنة)</h1>
+
+    <p class="article-meta" id="nutr-meta" data-en="🗓 Published: May 2026 &nbsp;|&nbsp; ✍️ Znar F. Edo &nbsp;|&nbsp; 🌍 Bilingual Article (EN / AR)" data-ar="🗓 تاريخ النشر: مايو 2026 &nbsp;|&nbsp; ✍️ زنار ف. إيدو &nbsp;|&nbsp; 🌍 مقال ثنائي اللغة">
+      🗓 Published: May 2026 &nbsp;|&nbsp; ✍️ Znar F. Edo &nbsp;|&nbsp; 🌍 Bilingual Article (EN / AR)
+    </p>
+
+    <p class="article-intro-text" id="nutr-intro" itemprop="description" data-en="Obesity is a chronic medical condition characterized by excessive accumulation of body fat to a degree that negatively affects health. It is associated with increased risk of metabolic disorders, cardiovascular diseases, type 2 diabetes, hypertension, and several forms of cancer. The World Health Organization classifies obesity as one of the most significant global health challenges." data-ar="السمنة حالة مرضية مزمنة تتميز بتراكم مفرط للدهون يؤثر سلبًا على الصحة. ترتبط بأمراض الأيض وأمراض القلب والسكري من النوع الثاني وارتفاع ضغط الدم وبعض السرطانات. تُصنفها منظمة الصحة العالمية كأحد أهم التحديات الصحية عالميًا.">
+      Obesity is a chronic medical condition characterized by excessive accumulation of body fat to a degree that negatively affects health. It is associated with increased risk of metabolic disorders, cardiovascular diseases, type 2 diabetes, hypertension, and several forms of cancer. The World Health Organization classifies obesity as one of the most significant global health challenges.
+    </p>
+
+    <!-- Arabic Overview -->
+    <div class="arabic-block">
+      <h4>نظرة عامة — Overview</h4>
+      <p>السمنة هي حالة مرضية مزمنة تتميز بتراكم الدهون في الجسم بشكل مفرط إلى درجة تؤثر سلبًا على الصحة العامة. لا تُعد السمنة مشكلة شكلية فقط، بل ترتبط بارتفاع خطر الإصابة بالعديد من الأمراض المزمنة مثل السكري وأمراض القلب وارتفاع ضغط الدم وبعض أنواع السرطان.</p>
+    </div>
+
+    <!-- What is Obesity -->
+    <h2 id="h2-what" data-en="What is Obesity?" data-ar="ما هي السمنة؟">What is Obesity?</h2>
+    <p id="p-what" data-en="Obesity occurs when energy intake consistently exceeds energy expenditure over a prolonged period, leading to pathological fat accumulation in adipose tissues. Body Mass Index (BMI) is the standard clinical tool used to classify body weight in adults." data-ar="تحدث السمنة عندما تتجاوز السعرات الداخلة الطاقة المستهلكة لفترة طويلة مما يؤدي لتراكم الدهون في الأنسجة الدهنية. يُستخدم مؤشر كتلة الجسم (BMI) كأداة سريرية معيارية لتصنيف الوزن لدى البالغين.">Obesity occurs when energy intake consistently exceeds energy expenditure over a prolonged period, leading to pathological fat accumulation in adipose tissues. Body Mass Index (BMI) is the standard clinical tool used to classify body weight in adults.</p>
+
+    <!-- BMI Box -->
+    <div class="bmi-box">
+      <h3 id="h3-bmi" data-en="📐 Body Mass Index (BMI) Formula" data-ar="📐 معادلة مؤشر كتلة الجسم (BMI)">📐 Body Mass Index (BMI) Formula</h3>
+      <div class="bmi-formula">BMI = Weight (kg) ÷ Height<sup>2</sup> (m²)</div>
+      <table class="bmi-table">
+        <thead>
+          <tr><th>BMI Range</th><th>Classification</th><th>التصنيف</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>&lt; 18.5</td><td>Underweight</td><td>نقص وزن</td></tr>
+          <tr><td>18.5 – 24.9</td><td>Normal Weight</td><td>وزن طبيعي</td></tr>
+          <tr><td>25 – 29.9</td><td>Overweight</td><td>زيادة وزن</td></tr>
+          <tr><td>30 – 39.9</td><td>Obesity</td><td>سمنة</td></tr>
+          <tr><td>≥ 40</td><td>Severe Obesity</td><td>سمنة مفرطة</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Is Obesity a Disease -->
+    <h2 id="h2-disease" data-en="Is Obesity a Disease?" data-ar="هل السمنة مرض؟">Is Obesity a Disease?</h2>
+    <p id="p-disease" data-en="Yes. Obesity is recognized as a chronic, multifactorial disease resulting from complex interactions between genetic, hormonal, dietary, behavioral, and environmental factors. It significantly affects metabolism and the function of multiple organ systems." data-ar="نعم. السمنة مرض مزمن متعدد العوامل ناتج عن تفاعل معقد بين العوامل الوراثية والهرمونية والغذائية والسلوكية والبيئية. تؤثر بشكل كبير على الأيض ووظائف أجهزة الجسم المختلفة.">Yes. Obesity is recognized as a chronic, multifactorial disease resulting from complex interactions between genetic, hormonal, dietary, behavioral, and environmental factors. It significantly affects metabolism and the function of multiple organ systems.</p>
+
+    <!-- Arabic block -->
+    <div class="arabic-block">
+      <h4>هل السمنة مرض؟</h4>
+      <p>نعم، تُعتبر السمنة مرضًا مزمنًا ومعقدًا ناتجًا عن تداخل عوامل وراثية وهرمونية وغذائية وسلوكية وبيئية. وقد تؤثر على عمليات الأيض (Metabolism) ووظائف أجهزة الجسم المختلفة.</p>
+    </div>
+
+    <!-- Causes -->
+    <h2 id="h2-causes" data-en="Main Causes of Obesity" data-ar="الأسباب الرئيسية للسمنة">Main Causes of Obesity</h2>
+
+    <h3 id="h3-c1" data-en="1. Excessive Calorie Intake" data-ar="١. الإفراط في السعرات الحرارية">1. Excessive Calorie Intake</h3>
+    <p id="p-c1" data-en="Consuming high-calorie foods — fast food, sugary beverages, refined carbohydrates, and saturated fats — leads to chronic positive energy balance and progressive fat storage." data-ar="تناول الأطعمة عالية السعرات كالوجبات السريعة والمشروبات السكرية والكربوهيدرات المكررة والدهون المشبعة يؤدي لتوازن طاقة إيجابي مزمن وتراكم تدريجي للدهون.">Consuming high-calorie foods — fast food, sugary beverages, refined carbohydrates, and saturated fats — leads to chronic positive energy balance and progressive fat storage.</p>
+
+    <h3 id="h3-c2" data-en="2. Physical Inactivity" data-ar="٢. قلة النشاط البدني">2. Physical Inactivity</h3>
+    <p id="p-c2" data-en="A sedentary lifestyle reduces total energy expenditure. Prolonged sitting and insufficient physical activity are key drivers of modern obesity." data-ar="أسلوب الحياة الخامل يقلل إنفاق الطاقة. الجلوس لفترات طويلة وقلة الرياضة من أهم أسباب السمنة الحديثة.">A sedentary lifestyle reduces total energy expenditure. Prolonged sitting and insufficient physical activity are key drivers of modern obesity.</p>
+
+    <h3 id="h3-c3" data-en="3. Genetic Factors" data-ar="٣. العوامل الوراثية">3. Genetic Factors</h3>
+    <p id="p-c3" data-en="Genes influence basal metabolic rate, appetite regulation, fat distribution, and insulin sensitivity. However, genetic predisposition interacts with lifestyle behaviors." data-ar="تؤثر الجينات على معدل الأيض وتنظيم الشهية وتوزيع الدهون وحساسية الأنسولين. غير أن الاستعداد الوراثي يتفاعل مع نمط الحياة.">Genes influence basal metabolic rate, appetite regulation, fat distribution, and insulin sensitivity. However, genetic predisposition interacts with lifestyle behaviors.</p>
+
+    <h3 id="h3-c4" data-en="4. Hormonal Disorders" data-ar="٤. اضطرابات الهرمونات">4. Hormonal Disorders</h3>
+    <p id="p-c4" data-en="Endocrine disorders such as hypothyroidism, Cushing syndrome, and insulin resistance can promote significant weight gain." data-ar="اضطرابات الغدد الصماء كقصور الغدة الدرقية ومتلازمة كوشينغ ومقاومة الأنسولين قد تؤدي لزيادة وزن ملحوظة.">Endocrine disorders such as hypothyroidism, Cushing syndrome, and insulin resistance can promote significant weight gain.</p>
+
+    <h3 id="h3-c5" data-en="5. Sleep Deprivation" data-ar="٥. قلة النوم">5. Sleep Deprivation</h3>
+    <p id="p-c5" data-en="Insufficient sleep disrupts the balance of <strong>Leptin</strong> (satiety hormone) and <strong>Ghrelin</strong> (hunger hormone), increasing appetite and cravings for high-calorie foods." data-ar="قلة النوم تخل بتوازن هرمون <strong>اللبتين</strong> (الشبع) وهرمون <strong>الجريلين</strong> (الجوع) مما يزيد الشهية والرغبة في الأطعمة عالية السعرات.">Insufficient sleep disrupts the balance of <strong>Leptin</strong> (satiety hormone) and <strong>Ghrelin</strong> (hunger hormone), increasing appetite and cravings for high-calorie foods.</p>
+
+    <h3 id="h3-c6" data-en="6. Psychological Factors" data-ar="٦. العوامل النفسية">6. Psychological Factors</h3>
+    <p id="p-c6" data-en="Chronic stress, anxiety, and depression may trigger emotional eating and elevate cortisol levels, which promotes abdominal fat accumulation." data-ar="التوتر المزمن والقلق والاكتئاب قد تؤدي للأكل العاطفي وارتفاع الكورتيزول الذي يعزز تراكم الدهون البطنية.">Chronic stress, anxiety, and depression may trigger emotional eating and elevate cortisol levels, which promotes abdominal fat accumulation.</p>
+
+    <h3 id="h3-c7" data-en="7. Medications" data-ar="٧. بعض الأدوية">7. Medications</h3>
+    <p id="p-c7" data-en="Certain drugs including corticosteroids, some antidepressants, antipsychotics, and antidiabetic agents may contribute to weight gain as a side effect." data-ar="أدوية كالكورتيكوستيرويدات ومضادات الاكتئاب ومضادات الذهان وأدوية السكري قد تسبب زيادة الوزن كأثر جانبي.">Certain drugs including corticosteroids, some antidepressants, antipsychotics, and antidiabetic agents may contribute to weight gain as a side effect.</p>
+
+    <!-- Hormones Section -->
+    <h2 id="h2-hormones" data-en="Role of Hormones in Obesity" data-ar="دور الهرمونات في السمنة">Role of Hormones in Obesity</h2>
+    <p id="p-hormones" data-en="Hormones are central regulators of appetite, metabolism, and fat storage. Key hormones involved in obesity include:" data-ar="الهرمونات هي المنظمات الرئيسية للشهية والأيض وتخزين الدهون. أبرز الهرمونات المرتبطة بالسمنة:">Hormones are central regulators of appetite, metabolism, and fat storage. Key hormones involved in obesity include:</p>
+    <ul id="ul-hormones" data-en="<li><strong>Insulin</strong> — regulates blood glucose and promotes fat storage</li><li><strong>Leptin</strong> — signals satiety to the hypothalamus</li><li><strong>Ghrelin</strong> — stimulates hunger and appetite</li><li><strong>Cortisol</strong> — stress hormone that promotes visceral fat accumulation</li><li><strong>Thyroid Hormones</strong> — regulate basal metabolic rate</li>" data-ar="<li><strong>الأنسولين</strong> — ينظم سكر الدم ويعزز تخزين الدهون</li><li><strong>اللبتين</strong> — يُرسل إشارات الشبع للمخ</li><li><strong>الجريلين</strong> — يُحفز الجوع والشهية</li><li><strong>الكورتيزول</strong> — هرمون التوتر ويعزز تراكم الدهون الحشوية</li><li><strong>هرمونات الغدة الدرقية</strong> — تنظم معدل الأيض الأساسي</li>">
+      <li><strong>Insulin</strong> — regulates blood glucose and promotes fat storage</li>
+      <li><strong>Leptin</strong> — signals satiety to the hypothalamus</li>
+      <li><strong>Ghrelin</strong> — stimulates hunger and appetite</li>
+      <li><strong>Cortisol</strong> — stress hormone that promotes visceral fat accumulation</li>
+      <li><strong>Thyroid Hormones</strong> — regulate basal metabolic rate</li>
+    </ul>
+
+    <!-- Health Risks -->
+    <h2 id="h2-risks" data-en="Health Risks of Obesity" data-ar="مخاطر السمنة الصحية">Health Risks of Obesity</h2>
+
+    <div class="risk-grid">
+      <div class="risk-item" id="risk-1" data-en="<span class=&quot;risk-icon&quot;>🩸</span>Type 2 Diabetes" data-ar="<span class=&quot;risk-icon&quot;>🩸</span>السكري النوع الثاني"><span class="risk-icon">🩸</span>Type 2 Diabetes</div>
+      <div class="risk-item" id="risk-2" data-en="<span class=&quot;risk-icon&quot;>❤️</span>Heart Disease" data-ar="<span class=&quot;risk-icon&quot;>❤️</span>أمراض القلب"><span class="risk-icon">❤️</span>Heart Disease</div>
+      <div class="risk-item" id="risk-3" data-en="<span class=&quot;risk-icon&quot;>🫀</span>Hypertension" data-ar="<span class=&quot;risk-icon&quot;>🫀</span>ارتفاع ضغط الدم"><span class="risk-icon">🫀</span>Hypertension</div>
+      <div class="risk-item" id="risk-4" data-en="<span class=&quot;risk-icon&quot;>🧪</span>Dyslipidemia" data-ar="<span class=&quot;risk-icon&quot;>🧪</span>اضطراب الدهون"><span class="risk-icon">🧪</span>Dyslipidemia</div>
+      <div class="risk-item" id="risk-5" data-en="<span class=&quot;risk-icon&quot;>🫁</span>Sleep Apnea" data-ar="<span class=&quot;risk-icon&quot;>🫁</span>انقطاع النفس النومي"><span class="risk-icon">🫁</span>Sleep Apnea</div>
+      <div class="risk-item" id="risk-6" data-en="<span class=&quot;risk-icon&quot;>🦴</span>Joint Disorders" data-ar="<span class=&quot;risk-icon&quot;>🦴</span>مشاكل المفاصل"><span class="risk-icon">🦴</span>Joint Disorders</div>
+      <div class="risk-item" id="risk-7" data-en="<span class=&quot;risk-icon&quot;>🧠</span>Depression &amp; Anxiety" data-ar="<span class=&quot;risk-icon&quot;>🧠</span>الاكتئاب والقلق"><span class="risk-icon">🧠</span>Depression &amp; Anxiety</div>
+      <div class="risk-item" id="risk-8" data-en="<span class=&quot;risk-icon&quot;>🏥</span>Fatty Liver Disease" data-ar="<span class=&quot;risk-icon&quot;>🏥</span>الكبد الدهني"><span class="risk-icon">🏥</span>Fatty Liver Disease</div>
+    </div>
+
+    <!-- Treatment -->
+    <h2 id="h2-treat" data-en="Management &amp; Treatment" data-ar="العلاج والتدخل الطبي">Management &amp; Treatment</h2>
+
+    <ol class="treatment-steps" id="ol-treat" data-en="<li><strong>Nutritional Therapy</strong> — Calorie-controlled diet with increased protein, fiber, vegetables, and reduced processed sugars and fats.</li><li><strong>Physical Exercise</strong> — Minimum 150 minutes/week of moderate aerobic activity plus resistance training to preserve lean muscle mass.</li><li><strong>Behavioral Modification</strong> — Stress management, improved sleep hygiene, and structured meal planning.</li><li><strong>Pharmacological Treatment</strong> — Medically supervised weight-loss medications where clinically indicated.</li><li><strong>Bariatric Surgery</strong> — Sleeve gastrectomy or gastric bypass for severe obesity (BMI ≥ 40 or ≥ 35 with comorbidities).</li>" data-ar="<li><strong>العلاج الغذائي</strong> — نظام غذائي محكوم السعرات مع زيادة البروتين والألياف والخضروات وتقليل السكريات والدهون المصنعة.</li><li><strong>التمارين البدنية</strong> — ١٥٠ دقيقة أسبوعيًا على الأقل من النشاط المعتدل مع تمارين المقاومة.</li><li><strong>تعديل السلوك</strong> — إدارة التوتر وتحسين النوم وتنظيم وجبات الطعام.</li><li><strong>العلاج الدوائي</strong> — أدوية إنقاص الوزن تحت إشراف طبي حيث يُشار إليها سريريًا.</li><li><strong>الجراحة</strong> — تكميم المعدة أو تحويل مسار المعدة للسمنة الشديدة (BMI ≥ 40 أو ≥ 35 مع أمراض مصاحبة).</li>">
+      <li><strong>Nutritional Therapy</strong> — Calorie-controlled diet with increased protein, fiber, vegetables, and reduced processed sugars and fats.</li>
+      <li><strong>Physical Exercise</strong> — Minimum 150 minutes/week of moderate aerobic activity plus resistance training to preserve lean muscle mass.</li>
+      <li><strong>Behavioral Modification</strong> — Stress management, improved sleep hygiene, and structured meal planning.</li>
+      <li><strong>Pharmacological Treatment</strong> — Medically supervised weight-loss medications where clinically indicated.</li>
+      <li><strong>Bariatric Surgery</strong> — Sleeve gastrectomy or gastric bypass for severe obesity (BMI ≥ 40 or ≥ 35 with comorbidities).</li>
+    </ol>
+
+    <!-- Arabic causes block -->
+    <div class="arabic-block">
+      <h4>أسباب السمنة — Causes of Obesity</h4>
+      <ul style="list-style:disc;padding-right:20px;">
+        <li>الإفراط في تناول الطعام والسعرات الزائدة</li>
+        <li>قلة النشاط البدني والجلوس لفترات طويلة</li>
+        <li>العوامل الوراثية والهرمونية</li>
+        <li>قلة النوم وتأثيرها على هرمونات الجوع والشبع</li>
+        <li>الضغط النفسي والتوتر والاكتئاب</li>
+        <li>بعض الأدوية (الكورتيزون، مضادات الاكتئاب)</li>
+      </ul>
+    </div>
+
+    <!-- Arabic treatment block -->
+    <div class="arabic-block">
+      <h4>كيف نعالج السمنة؟</h4>
+      <ul style="list-style:disc;padding-right:20px;">
+        <li>تعديل النظام الغذائي وتقليل السعرات</li>
+        <li>ممارسة الرياضة ١٥٠ دقيقة أسبوعيًا على الأقل</li>
+        <li>تحسين النوم وإدارة التوتر</li>
+        <li>العلاج الدوائي تحت إشراف طبي</li>
+        <li>العمليات الجراحية (تكميم المعدة / تحويل المسار) في الحالات الشديدة</li>
+      </ul>
+    </div>
+
+    <!-- Conclusion -->
+    <h2 id="h2-conclusion" data-en="Conclusion — الخلاصة" data-ar="الخلاصة">Conclusion — الخلاصة</h2>
+    <div class="conclusion-box">
+      <p id="p-conclusion" data-en="Obesity is a multifactorial chronic disease driven by genetic, metabolic, hormonal, behavioral, and environmental factors. It is not merely a cosmetic concern but a serious medical condition associated with life-threatening comorbidities. Long-term management requires individualized lifestyle modification, evidence-based nutritional strategies, regular physical activity, and medical supervision when necessary." data-ar="السمنة مرض مزمن متعدد العوامل تشمل الوراثة والهرمونات والتغذية والسلوك والبيئة. ليست مشكلة جمالية بل حالة طبية خطيرة مرتبطة بأمراض مهددة للحياة. يتطلب العلاج تعديل نمط الحياة والتغذية السليمة والنشاط البدني والمتابعة الطبية عند الحاجة.">Obesity is a multifactorial chronic disease driven by genetic, metabolic, hormonal, behavioral, and environmental factors. It is not merely a cosmetic concern but a serious medical condition associated with life-threatening comorbidities. Long-term management requires individualized lifestyle modification, evidence-based nutritional strategies, regular physical activity, and medical supervision when necessary.</p>
+    </div>
+
+    <div class="arabic-block">
+      <p>السمنة مرض مزمن ومعقد ينتج عن تفاعل عدة عوامل تشمل التغذية، النشاط البدني، الوراثة، الهرمونات والعوامل النفسية. الوقاية والعلاج يعتمدان على تعديل نمط الحياة، التغذية الصحية، النشاط البدني والمتابعة الطبية عند الحاجة.</p>
+    </div>
+
+    <!-- References -->
+    <h2 id="h2-refs" data-en="📚 References" data-ar="📚 المصادر">📚 References</h2>
+    <ul class="references-list">
+      <li>🔗 <a href="https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight" target="_blank" rel="noopener">World Health Organization (WHO) — Obesity and Overweight</a></li>
+      <li>🔗 <a href="https://www.cdc.gov/obesity/index.html" target="_blank" rel="noopener">Centers for Disease Control and Prevention (CDC) — Obesity</a></li>
+      <li>🔗 <a href="https://www.niddk.nih.gov/health-information/weight-management" target="_blank" rel="noopener">National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)</a></li>
+    </ul>
+
+  </div><!-- end article-body -->
+  </article>
+
+</div><!-- end article-panel -->
+
+<!-- ARTICLE PANEL (hidden by default) -->
+<div class="article-pane          <tr data-en="<td>RBC</td><td>Red Blood Cells (RBC)</td><td>Oxygen transport via Hemoglobin</td><td>Male: 4.5 – 5.9, Female: 4.1 – 5.1 x10¹²/L</td>"
+              data-ar="<td>RBC</td><td>عدد كريات الدم الحمراء (RBC)</td><td>نقل الأكسجين إلى الأنسجة</td><td>الرجال: 4.5 - 5.9، النساء: 4.1 - 5.1 مليون/ميكرولتر</td>">
+            <td>RBC</td><td>Red Blood Cells (RBC)</td><td>Oxygen transport via Hemoglobin</td><td>Male: 4.5 – 5.9, Female: 4.1 – 5.1 x10¹²/L</td>
+          </tr>
+          <tr data-en="<td>Hb</td><td>Hemoglobin (Hb)</td><td>Oxygen-binding protein in RBCs</td><td>Male: 13.5 – 17.5, Female: 12.0 – 15.5 g/dL</td>"
+              data-ar="<td>Hb</td><td>الهيموغلوبين (Hb)</td><td>حمل الأكسجين في خلايا الدم</td><td>الرجال: 13.5 - 17.5، النساء: 12.0 - 15.5 جم/ديسيلتر</td>">
+            <td>Hb</td><td>Hemoglobin (Hb)</td><td>Oxygen-binding protein in RBCs</td><td>Male: 13.5 – 17.5, Female: 12.0 – 15.5 g/dL</td>
+          </tr>
+          <tr data-en="<td>HCT</td><td>Hematocrit (HCT)</td><td>Percentage volume of RBCs in blood</td><td>Male: 41% – 53%, Female: 36% – 46%</td>"
+              data-ar="<td>HCT</td><td>الهيماتوكريت (HCT)</td><td>نسبة خلايا الدم الحمراء للدم الكلي</td><td>الرجال: 41% - 53%، النساء: 36% - 46%</td>">
+            <td>HCT</td><td>Hematocrit (HCT)</td><td>Percentage volume of RBCs in blood</td><td>Male: 41% – 53%, Female: 36% – 46%</td>
+          </tr>
+          <tr data-en="<td>WBC</td><td>White Blood Cells (WBC)</td><td>Immune defense against pathogens</td><td>4,000 – 11,000 /µL</td>"
+              data-ar="<td>WBC</td><td>عدد كريات الدم البيضاء (WBC)</td><td>مقاومة العدوى ومحاربة الجراثيم</td><td>4,000 - 11,000 /ميكرولتر</td>">
+            <td>WBC</td><td>White Blood Cells (WBC)</td><td>Immune defense against pathogens</td><td>4,000 – 11,000 /µL</td>
+          </tr>
+          <tr data-en="<td>PLT</td><td>Platelets (PLT)</td><td>Hemostasis and blood clot formation</td><td>150,000 – 450,000 /µL</td>"
+              data-ar="<td>PLT</td><td>عدد الصفائح الدموية (PLT)</td><td>تجلط الدم ومنع النزيف</td><td>150,000 - 450,000 /ميكرولتر</td>">
+            <td>PLT</td><td>Platelets (PLT)</td><td>Hemostasis and blood clot formation</td><td>150,000 – 450,000 /µL</td>
+          </tr>
+          <tr data-en="<td>MCV</td><td>Mean Corpuscular Volume (MCV)</td><td>Measures the average size of RBCs</td><td>80 – 100 fL</td>"
+              data-ar="<td>MCV</td><td>متوسط حجم الكرية (MCV)</td><td>قياس متوسط حجم خلايا الدم الحمراء</td><td>80 - 100 فيمتولتر</td>">
+            <td>MCV</td><td>Mean Corpuscular Volume (MCV)</td><td>Measures the average size of RBCs</td><td>80 – 100 fL</td>
+          </tr>
+          <tr data-en="<td>MCH</td><td>Mean Corpuscular Hemoglobin (MCH)</td><td>Average amount of Hb per RBC</td><td>27 – 33 pg</td>"
+              data-ar="<td>MCH</td><td>متوسط كمية الهيموغلوبين في الكرية (MCH)</td><td>متوسط كمية الهيموغلوبين داخل كل خلية حمراء</td><td>27 - 33 بيكوغرام</td>">
+            <td>MCH</td><td>Mean Corpuscular Hemoglobin (MCH)</td><td>Average amount of Hb per RBC</td><td>27 – 33 pg</td>
+          </tr>
+          <tr data-en="<td>MCHC</td><td>Mean Corpuscular Hemoglobin Concentration (MCHC)</td><td>Average concentration of Hb in RBC volume</td><td>32 – 36 g/dL</td>"
+              data-ar="<td>MCHC</td><td>متوسط تركيز الهيموغلوبين في الكرية (MCHC)</td><td>تركيز الهيموغلوبين في حجم خلايا حمراء محدد</td><td>32 - 36 جم/ديسيلتر</td>">
+            <td>MCHC</td><td>Mean Corpuscular Hemoglobin Concentration (MCHC)</td><td>Average concentration of Hb in RBC volume</td><td>32 – 36 g/dL</td>
+          </tr>
+          <tr data-en="<td>RDW</td><td>Red Cell Distribution Width (RDW)</td><td>Indicates variation in RBC sizes</td><td>11.5% – 14.5%</td>"
+              data-ar="<td>RDW</td><td>تباين حجم كريات الدم الحمراء (RDW)</td><td>قياس مدى التفاوت والاختلاف في حجم خلايا الدم الحمراء</td><td>11.5% - 14.5%</td>">
+            <td>RDW</td><td>Red Cell Distribution Width (RDW)</td><td>Indicates variation in RBC sizes</td><td>11.5% – 14.5%</td>
+          </tr>�هزة تحليل أمراض الدم الآلية، حيث يقيس تركيز وحجم وتوزيع سلالات الخلايا المختلفة في الدورة الدموية.">A Complete Blood Count (CBC) evaluates the cellular elements of blood. The test is performable within minutes using automated hematology analyzers, measuring the concentration, size, and distribution of different cell lines in the circulatory system.</p>
+
+    <!-- Components Section -->
+    <h2 id="cbc-h2-components" data-en="CBC Components &amp; Normal Ranges" data-ar="مكونات فحص CBC ومعدلاتها الطبيعية">CBC Components &amp; Normal Ranges</h2>
+    <p id="cbc-p-components" data-en="A standard CBC comprises several parameters, each reflecting a specific aspect of hematopoiesis and immune system status:" data-ar="يتكون فحص CBC القياسي من عدة مؤشرات، يعكس كل منها جانباً معيناً من عملية تكوين خلايا الدم وحالة الجهاز المناعي:"></p>
+
+    <div class="cbc-table-container">
+      <table class="cbc-table">
+        <thead>
+          <tr data-en="<th>Abbreviation</th><th>Component Name</th><th>Function</th><th>Normal Range</th>"
+              data-ar="<th>الاختصار</th><th>اسم المكون</th><th>الوظيفة</th><th>القيم الطبيعية</th>">
+            <th>Abbreviation</th><th>Component Name</th><th>Function</th><th>Normal Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-en="<td>RBC</td><td>Red Blood Cells (كريات الدم الحمراء)</td><td>Oxygen transport via hemoglobin</td><td>4.1 – 5.9 x10¹²/L</td>"
+              data-ar="<td>RBC</td><td>كريات الدم الحمراء</td><td>نقل الأوكسجين إلى الأنسجة</td><td>4.1 - 5.9 مليون/ميكرولتر</td>">
+            <td>RBC</td><td>Red Blood Cells (كريات الدم الحمراء)</td><td>Oxygen transport via hemoglobin</td><td>4.1 – 5.9 x10¹²/L</td>
+          </tr>
+          <tr data-en="<td>Hb</td><td>Hemoglobin (الهيموغلوبين)</td><td>Oxygen-binding protein in RBCs</td><td>12.0 – 17.5 g/dL</td>"
+              data-ar="<td>Hb</td><td>الهيموغلوبين</td><td>حمل الأوكسجين في خلايا الدم</td><td>12 - 17.5 جم/ديسيلتر</td>">
+            <td>Hb</td><td>Hemoglobin (الهيموغلوبين)</td><td>Oxygen-binding protein in RBCs</td><td>12.0 – 17.5 g/dL</td>
+          </tr>
+          <tr data-en="<td>HCT</td><td>Hematocrit (الهيماتوكريت)</td><td>Percentage volume of RBCs in blood</td><td>36% – 53%</td>"
+              data-ar="<td>HCT</td><td>الهيماتوكريت</td><td>نسبة خلايا الدم الحمراء للدم الكلي</td><td>36% - 53%</td>">
+            <td>HCT</td><td>Hematocrit (الهيماتوكريت)</td><td>Percentage volume of RBCs in blood</td><td>36% – 53%</td>
+          </tr>
+          <tr data-en="<td>WBC</td><td>White Blood Cells (كريات الدم البيضاء)</td><td>Immune defense against pathogens</td><td>4,000 – 11,000 /µL</td>"
+              data-ar="<td>WBC</td><td>كريات الدم البيضاء</td><td>مقاومة العدوى ومحاربة الجراثيم</td><td>4,000 - 11,000 /ميكرولتر</td>">
+            <td>WBC</td><td>White Blood Cells (كريات الدم البيضاء)</td><td>Immune defense against pathogens</td><td>4,000 – 11,000 /µL</td>
+          </tr>
+          <tr data-en="<td>PLT</td><td>Platelets (الصفائح الدموية)</td><td>Hemostasis and blood clot formation</td><td>150,000 – 450,000 /µL</td>"
+              data-ar="<td>PLT</td><td>الصفائح الدموية</td><td>تجلط الدم ومنع النزيف</td><td>150,000 - 450,000 /ميكرولتر</td>">
+            <td>PLT</td><td>Platelets (الصفائح الدموية)</td><td>Hemostasis and blood clot formation</td><td>150,000 – 450,000 /µL</td>
+          </tr>
+          <tr data-en="<td>MCV</td><td>Mean Corpuscular Volume</td><td>Measures the average size of RBCs</td><td>80 – 100 fL</td>"
+              data-ar="<td>MCV</td><td>حجم الكرية المتوسط (MCV)</td><td>قياس متوسط حجم خلايا الدم الحمراء</td><td>80 - 100 فيمتولتر</td>">
+            <td>MCV</td><td>Mean Corpuscular Volume</td><td>Measures the average size of RBCs</td><td>80 – 100 fL</td>
+          </tr>
+          <tr data-en="<td>MCH</td><td>Mean Corpuscular Hemoglobin</td><td>Average amount of Hb per RBC</td><td>27 – 33 pg</td>"
+              data-ar="<td>MCH</td><td>كمية الهيموغلوبين المتوسطة (MCH)</td><td>متوسط كمية الهيموغلوبين داخل كل خلية حمراء</td><td>27 - 33 بيكوغرام</td>">
+            <td>MCH</td><td>Mean Corpuscular Hemoglobin</td><td>Average amount of Hb per RBC</td><td>27 – 33 pg</td>
+          </tr>
+          <tr data-en="<td>MCHC</td><td>MCH Concentration</td><td>Average concentration of Hb in RBC volume</td><td>32 – 36 g/dL</td>"
+              data-ar="<td>MCHC</td><td>تركيز الهيموغلوبين المتوسط (MCHC)</td><td>تركيز الهيموغلوبين في حجم خلايا حمراء محدد</td><td>32 - 36 جم/ديسيلتر</td>">
+            <td>MCHC</td><td>MCH Concentration</td><td>Average concentration of Hb in RBC volume</td><td>32 – 36 g/dL</td>
+          </tr>
+          <tr data-en="<td>RDW</td><td>Red Cell Distribution Width</td><td>Indicates variation in RBC sizes</td><td>11.5% – 15.0%</td>"
+              data-ar="<td>RDW</td><td>اختلاف حجم الكريات (RDW)</td><td>قياس مدى التفاوت والاختلاف في حجم خلايا الدم الحمراء</td><td>11% - 15%</td>">
+            <td>RDW</td><td>Red Cell Distribution Width</td><td>Indicates variation in RBC sizes</td><td>11.5% – 15.0%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Visual Infographic -->
+    <h2 id="cbc-h2-infographic" data-en="Visual Infographic Guide" data-ar="مخطط انفوجرافيك توضيحي">Visual Infographic Guide</h2>
+    <p id="cbc-p-infographic" data-en="Refer to this clinical infographic for a visual breakdown of CBC parameters, analysis steps, and advice before testing:" data-ar="يرجى مراجعة هذا الانفوجرافيك السريري للحصول على تفصيل مرئي لمؤشرات CBC وخطوات التحليل والنصائح المتبعة قبل الفحص:"></p>
+    <div class="cbc-infographic-container">
+      <img src="cbc.jpg" alt="CBC Complete Blood Count Infographic" loading="lazy">
+    </div>
+
+    <!-- Result Interpretation -->
+    <h2 id="cbc-h2-interpretation" data-en="Result Interpretation" data-ar="تفسير النتائج">Result Interpretation</h2>
+    <p id="cbc-p-interpretation" data-en="Clinical deviations in CBC values assist in identifying specific medical conditions:" data-ar="تساعد الانحرافات والأنماط غير الطبيعية في قيم فحص CBC في تحديد حالات طبية معينة:"></p>
+
+    <div class="cbc-table-container">
+      <table class="cbc-table">
+        <thead>
+          <tr data-en="<th>Condition / Value</th><th>Potential Clinical Diagnosis</th>"
+              data-ar="<th>الحالة / المؤشر</th><th>التشخيص السريري المحتمل</th>">
+            <th>Condition / Value</th><th>Potential Clinical Diagnosis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-en="<td class='status-high'>High RBC / Hb / Hct</td><td>Dehydration, chronic hypoxia (e.g. smoking, lung disease), or Polycythemia Vera.</td>"
+              data-ar="<td class='status-high'>ارتفاع RBC / Hb / Hct</td><td>قد يدل على الجفاف، أو أمراض الرئة والقلب، أو كثرة الحمر الحقيقية.</td>">
+            <td class="status-high">High RBC / Hb / Hct</td><td>Dehydration, chronic hypoxia (e.g. smoking, lung disease), or Polycythemia Vera.</td>
+          </tr>
+          <tr data-en="<td class='status-low'>Low RBC / Hb / Hct</td><td>Anemia (iron deficiency, Vitamin B12/folate deficiency, blood loss, or bone marrow failure).</td>"
+              data-ar="<td class='status-low'>انخفاض RBC / Hb / Hct</td><td>فقر دم بسبب نقص الحديد، نقص فيتامين B12 أو الفولات، نزيف، أو أمراض مزمنة.</td>">
+            <td class="status-low">Low RBC / Hb / Hct</td><td>Anemia (iron deficiency, Vitamin B12/folate deficiency, blood loss, or bone marrow failure).</td>
+          </tr>
+          <tr data-en="<td class='status-high'>High WBC</td><td>Active infection (bacterial/viral), systemic inflammation, tissue damage, or leukemia.</td>"
+              data-ar="<td class='status-high'>ارتفاع WBC</td><td>قد يدل على عدوى، التهاب، إجهاد، أو بعض أمراض الدم.</td>">
+            <td class="status-high">High WBC</td><td>Active infection (bacterial/viral), systemic inflammation, tissue damage, or leukemia.</td>
+          </tr>
+          <tr data-en="<td class='status-low'>Low Platelets (PLT)</td><td>Thrombocytopenia (increased bleeding risk, autoimmune destruction, or medication side effects).</td>"
+              data-ar="<td class='status-low'>انخفاض الصفائح (PLT)</td><td>قد يدل على نزيف، أمراض مناعية، أو تأثير أدوية.</td>">
+            <td class="status-low">Low Platelets (PLT)</td><td>Thrombocytopenia (increased bleeding risk, autoimmune destruction, or medication side effects).</td>
+          </tr>
+          <tr data-en="<td class='status-normal'>Normal CBC</td><td>Blood cells within normal physiologic parameters; no current indications of hematologic disease.</td>"
+              data-ar="<td class='status-normal'>CBC طبيعي</td><td>يشير إلى عدم وجود اضطراب ظاهر في مكونات الدم.</td>">
+            <td class="status-normal">Normal CBC</td><td>Blood cells within normal physiologic parameters; no current indications of hematologic disease.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Clinical Case -->
+    <h2 id="cbc-h2-case" data-en="Clinical Case Study" data-ar="حالة سريرية">Clinical Case Study</h2>
+    <p id="cbc-p-case" data-en="Below is a sample laboratory report depicting a classical presentation of microcytic hypochromic anemia, commonly associated with iron deficiency:" data-ar="فيما يلي نموذج لتقرير مخبري يوضح الحالة التقليدية لفقر الدم صغير الخلايا ناقص الصباغ، المرتبط عادة بنقص الحديد:"></p>
+    
+    <div class="lab-report">
+      <div class="lab-report-header">
+        <span data-en="PATIENT: Female, 22 years old" data-ar="المريض: أنثى، ٢٢ عاماً">PATIENT: Female, 22 years old</span>
+        <span data-en="REPORT ID: #2026-9871" data-ar="رقم التقرير: #٢٠٢٦-٩٨٧١">REPORT ID: #2026-9871</span>
+      </div>
+      <div class="lab-report-title" data-en="HEMATOLOGY CLINICAL REPORT: CBC" data-ar="تقرير أمراض الدم السريري: CBC">HEMATOLOGY CLINICAL REPORT: CBC</div>
+      
+      <div class="lab-report-row" data-en="<span class='name'>Hemoglobin (Hb)</span><span class='val status-low'>8.5 g/dL</span><span class='ref'>[Ref: 12.0 - 15.5]</span>"
+                                  data-ar="<span class='name'>الهيموغلوبين (Hb)</span><span class='val status-low'>8.5 جم/ديسيلتر</span><span class='ref'>[الطبيعي: 12.0 - 15.5]</span>">
+        <span class="name">Hemoglobin (Hb)</span><span class="val status-low">8.5 g/dL</span><span class="ref">[Ref: 12.0 - 15.5]</span>
+      </div>
+      
+      <div class="lab-report-row" data-en="<span class='name'>Mean Corpuscular Volume (MCV)</span><span class='val status-low'>68 fL</span><span class='ref'>[Ref: 80 - 100]</span>"
+                                  data-ar="<span class='name'>متوسط حجم الكرية (MCV)</span><span class='val status-low'>68 فيمتولتر</span><span class='ref'>[الطبيعي: 80 - 100]</span>">
+        <span class="name">Mean Corpuscular Volume (MCV)</span><span class="val status-low">68 fL</span><span class="ref">[Ref: 80 - 100]</span>
+      </div>
+      
+      <div class="lab-report-row" data-en="<span class='name'>Red Blood Cells (RBC)</span><span class='val status-low'>3.1 x10¹²/L</span><span class='ref'>[Ref: 4.1 - 5.1]</span>"
+                                  data-ar="<span class='name'>عدد كريات الدم الحمراء (RBC)</span><span class='val status-low'>3.1 مليون/ميكرولتر</span><span class='ref'>[الطبيعي: 4.1 - 5.1]</span>">
+        <span class="name">Red Blood Cells (RBC)</span><span class="val status-low">3.1 x10¹²/L</span><span class="ref">[Ref: 4.1 - 5.1]</span>
+      </div>
+      
+      <div class="lab-report-row" data-en="<span class='name'>White Blood Cells (WBC)</span><span class='val status-normal'>9,000 /µL</span><span class='ref'>[Ref: 4,000 - 11,000]</span>"
+                                  data-ar="<span class='name'>عدد كريات الدم البيضاء (WBC)</span><span class='val status-normal'>9,000 /ميكرولتر</span><span class='ref'>[الطبيعي: 4,000 - 11,000]</span>">
+        <span class="name">White Blood Cells (WBC)</span><span class="val status-normal">9,000 /µL</span><span class="ref">[Ref: 4,000 - 11,000]</span>
+      </div>
+      
+      <div class="lab-report-row" data-en="<span class='name'>Platelets (PLT)</span><span class='val status-normal'>410,000 /µL</span><span class='ref'>[Ref: 150,000 - 450,000]</span>"
+                                  data-ar="<span class='name'>عدد الصفائح الدموية (PLT)</span><span class='val status-normal'>410,000 /ميكرولتر</span><span class='ref'>[الطبيعي: 150,000 - 450,000]</span>">
+        <span class="name">Platelets (PLT)</span><span class="val status-normal">410,000 /µL</span><span class="ref">[Ref: 150,000 - 450,000]</span>
+      </div>
+      
+      <div class="lab-report-diagnosis" data-en="CLINICAL DIAGNOSIS: Iron Deficiency Anemia (فقر دم بنقص الحديد)"
+                                        data-ar="التشخيص السريري: فقر دم بنقص الحديد (Iron Deficiency Anemia)">
+        CLINICAL DIAGNOSIS: Iron Deficiency Anemia (فقر دم بنقص الحديد)
+      </div>
+    </div>
+
+    <!-- Interactive CBC Analyzer -->
+    <h2 id="cbc-h2-analyzer" data-en="Interactive CBC Simulator" data-ar="محلل فحص CBC التفاعلي">Interactive CBC Simulator</h2>
+    <p id="cbc-p-analyzer" data-en="Simulate a CBC result analysis by entering custom blood parameters below. Our interactive algorithm will evaluate the inputs and display standard hematological classifications:" data-ar="قم بمحاكاة تحليل نتائج فحص CBC عن طريق إدخال قيم مؤشرات الدم أدناه. سيقوم برنامجنا التفاعلي بتقييم المدخلات وعرض التصنيفات المخبرية المعتمدة:"></p>
+    
+    <div class="cbc-analyzer">
+      <h3 data-en="CBC Lab Values Evaluation" data-ar="تقييم قيم فحص CBC المخبرية">CBC Lab Values Evaluation</h3>
+      <div class="cbc-inputs-grid">
+        <div class="cbc-input-group">
+          <label for="analyzer-gender" data-en="Patient Gender" data-ar="جنس المريض">Patient Gender</label>
+          <select id="analyzer-gender">
+            <option value="male" data-en="Male (ذكر)" data-ar="ذكر">Male (ذكر)</option>
+            <option value="female" data-en="Female (أنثى)" data-ar="أنثى">Female (أنثى)</option>
+          </select>
+        </div>
+        <div class="cbc-input-group">
+          <label for="analyzer-hb" data-en="Hemoglobin (Hb) (g/dL)" data-ar="الهيموغلوبين (Hb) (جم/ديسيلتر)">Hemoglobin (Hb) (g/dL)</label>
+          <input type="number" id="analyzer-hb" step="0.1" placeholder="e.g. 13.5" value="13.5">
+        </div>
+        <div class="cbc-input-group">
+          <label for="analyzer-rbc" data-en="Red Blood Cells (RBC) (M/µL)" data-ar="عدد كريات الدم الحمراء (RBC) (مليون/ميكرولتر)">Red Blood Cells (RBC) (M/µL)</label>
+          <input type="number" id="analyzer-rbc" step="0.1" placeholder="e.g. 4.8" value="4.8">
+        </div>
+        <div class="cbc-input-group">
+          <label for="analyzer-wbc" data-en="White Blood Cells (WBC) (/µL)" data-ar="عدد كريات الدم البيضاء (WBC) (/ميكرولتر)">White Blood Cells (WBC) (/µL)</label>
+          <input type="number" id="analyzer-wbc" step="100" placeholder="e.g. 7000" value="7000">
+        </div>
+        <div class="cbc-input-group">
+          <label for="analyzer-plt" data-en="Platelets (PLT) (/µL)" data-ar="عدد الصفائح الدموية (PLT) (/ميكرولتر)">Platelets (PLT) (/µL)</label>
+          <input type="number" id="analyzer-plt" step="1000" placeholder="e.g. 250000" value="250000">
+        </div>
+        <div class="cbc-input-group">
+          <label for="analyzer-mcv" data-en="MCV (fL)" data-ar="متوسط حجم الكرية (MCV) (فيمتولتر)">MCV (fL)</label>
+          <input type="number" id="analyzer-mcv" step="1" placeholder="e.g. 90" value="90">
+        </div>
+      </div>
+      <button class="cbc-btn-analyze" id="btn-cbc-analyze" onclick="runCbcAnalysis()" data-en="Analyze Results" data-ar="تحليل النتائج">Analyze Results</button>
+      
+      <div class="cbc-results-panel" id="cbc-results-panel">
+         <h4 style="text-align:center; margin-bottom:15px; color:var(--primary);" data-en="Clinical Analysis Report" data-ar="تقرير التحليل السريري">Clinical Analysis Report</h4>
+         <div id="cbc-results-items"></div>
+         <div id="cbc-results-summary" class="cbc-result-summary"></div>
+      </div>
+    </div>
+
+
+
+    <!-- References -->
+    <h2 id="cbc-h2-refs" data-en="📚 International Sources" data-ar="📚 المصادر العالمية">📚 International Sources</h2>
+    <ul class="references-list">
+      <li>🔗 <a href="https://www.who.int" target="_blank" rel="noopener">WHO - World Health Organization</a></li>
+      <li>🔗 <a href="https://www.mayoclinic.org" target="_blank" rel="noopener">Mayo Clinic</a></li>
+      <li>🔗 <a href="https://www.nih.gov" target="_blank" rel="noopener">NIH - National Institutes of Health</a></li>
+      <li>🔗 <a href="https://medlineplus.gov" target="_blank" rel="noopener">MedlinePlus</a></li>
+      <li>🔗 <a href="https://my.clevelandclinic.org" target="_blank" rel="noopener">Cleveland Clinic</a></li>
+    </ul>
+
+  </div><!-- end article-body -->
+  </article>
+
+</div><!-- end article-panel -->
+
+</section>
+<!-- ===== END NUTRITION SCIENCE ===== -->
+
+<section id="contact">
+
+<h2 class="section-title">
+Contact <span>Me</span>
+</h2>
+
+<div class="contact-box">
+
+<p>
+Feel free to contact me through social media platforms.
+</p>
+
+<div class="socials">
+
+<a href="https://wa.me/9647512109755" target="_blank" class="whatsapp">
+WhatsApp
+</a>
+
+<a href="https://www.instagram.com/znvara" target="_blank" class="instagram">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Znar F. Edo — All Rights Reserved
+</footer>
+
+<script>
+
+const modeBtn = document.getElementById("modeSwitch");
+
+/* load saved mode */
+if(localStorage.getItem("hospitalTheme")==="dark"){
+    document.body.classList.add("dark");
+    if(modeBtn) modeBtn.innerText="Light Mode";
+}
+
+/* toggle */
+if(modeBtn){
+    modeBtn.onclick = () => {
+        document.body.classList.toggle("dark");
+        const isDark = document.body.classList.contains("dark");
+        localStorage.setItem("hospitalTheme", isDark ? "dark" : "light");
+        modeBtn.innerText = isDark ? "Light Mode" : "Dark Mode";
+    };
+}
+
+function openArticle(id){
+  document.getElementById('topics-grid').style.display='none';
+  if(document.getElementById('articles')) document.getElementById('articles').style.display='none';
+  var panel=document.getElementById('panel-'+id);
+  panel.classList.add('open');
+  panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function closeArticle(id){
+  document.getElementById('panel-'+id).classList.remove('open');
+  document.getElementById('topics-grid').style.display='grid';
+  if(document.getElementById('articles')) document.getElementById('articles').style.display='block';
+  document.getElementById('nutrition').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* ===== CBC SIMULATOR LOGIC ===== */
+function runCbcAnalysis(){
+    const gender = document.getElementById('analyzer-gender').value;
+    const hb = parseFloat(document.getElementById('analyzer-hb').value);
+    const rbc = parseFloat(document.getElementById('analyzer-rbc').value);
+    const wbc = parseFloat(document.getElementById('analyzer-wbc').value);
+    const plt = parseFloat(document.getElementById('analyzer-plt').value);
+    const mcv = parseFloat(document.getElementById('analyzer-mcv').value);
+    
+    if (isNaN(hb) || isNaN(rbc) || isNaN(wbc) || isNaN(plt) || isNaN(mcv)) {
+        alert(lang === 'ar' ? 'يرجى إدخال جميع القيم بشكل صحيح.' : 'Please enter all values correctly.');
+        return;
+    }
+    
+    let resultsHTML = '';
+    let isAbnormal = false;
+    let diagnosisEn = [];
+    let diagnosisAr = [];
+    
+    function getStatus(val, min, max, labelEn, labelAr, unit) {
+        let status = 'normal';
+        let statusTextEn = 'Normal';
+        let statusTextAr = 'طبيعي';
+        let badgeClass = 'normal';
+        
+        if (val < min) {
+            status = 'low';
+            statusTextEn = 'Low';
+            statusTextAr = 'منخفض';
+            badgeClass = 'low';
+            isAbnormal = true;
+        } else if (val > max) {
+            status = 'high';
+            statusTextEn = 'High';
+            statusTextAr = 'مرتفع';
+            badgeClass = 'high';
+            isAbnormal = true;
+        }
+        
+        const currentStatusText = (lang === 'ar') ? statusTextAr : statusTextEn;
+        const nameText = (lang === 'ar') ? labelAr : labelEn;
+        
+        return {
+            status: status,
+            html: `<div class="cbc-result-item">
+                <span class="label">${nameText}</span>
+                <span>
+                    ${val} ${unit} &nbsp;
+                    <span class="cbc-badge ${badgeClass}">${currentStatusText}</span>
+                    <small style="color:var(--muted); margin-left: 8px;">(${min} - ${max})</small>
+                </span>
+            </div>`
+        };
+    }
+    
+    const hbMin = (gender === 'male') ? 13.5 : 12.0;
+    const hbMax = (gender === 'male') ? 17.5 : 15.5;
+    const rbcMin = (gender === 'male') ? 4.5 : 4.1;
+    const rbcMax = (gender === 'male') ? 5.9 : 5.1;
+    
+    const hbRes = getStatus(hb, hbMin, hbMax, 'Hemoglobin (Hb)', 'الهيموغلوبين (Hb)', (lang === 'ar' ? 'جم/ديسيلتر' : 'g/dL'));
+    const rbcRes = getStatus(rbc, rbcMin, rbcMax, 'Red Blood Cells (RBC)', 'عدد كريات الدم الحمراء (RBC)', (lang === 'ar' ? 'مليون/ميكرولتر' : 'M/µL'));
+    const wbcRes = getStatus(wbc, 4000, 11000, 'White Blood Cells (WBC)', 'عدد كريات الدم البيضاء (WBC)', (lang === 'ar' ? 'لكل ميكرولتر' : '/µL'));
+    const pltRes = getStatus(plt, 150000, 450000, 'Platelets (PLT)', 'عدد الصفائح الدموية (PLT)', (lang === 'ar' ? 'لكل ميكرولتر' : '/µL'));
+    const mcvRes = getStatus(mcv, 80, 100, 'MCV', 'متوسط حجم الكرية (MCV)', (lang === 'ar' ? 'فيمتولتر' : 'fL'));
+    
+    resultsHTML += hbRes.html + rbcRes.html + wbcRes.html + pltRes.html + mcvRes.html;
+    
+    if (hbRes.status === 'low') {
+        if (mcvRes.status === 'low') {
+            diagnosisEn.push("Microcytic Anemia (suggests Iron Deficiency Anemia)");
+            diagnosisAr.push("فقر الدم صغير الكريات (يرجح فقر دم بنقص الحديد)");
+        } else if (mcvRes.status === 'high') {
+            diagnosisEn.push("Macrocytic Anemia (suggests Vitamin B12 or Folate Deficiency)");
+            diagnosisAr.push("فقر الدم كبير الكريات (يرجح نقص فيتامين B12 أو الفولات)");
+        } else {
+            diagnosisEn.push("Normocytic Anemia (potential blood loss or chronic condition)");
+            diagnosisAr.push("فقر دم سوي الكريات (قد ينتج عن فقدان دم أو مرض مزمن)");
+        }
+    } else if (hbRes.status === 'high') {
+        diagnosisEn.push("Elevated Hemoglobin (Polycythemia / Dehydration)");
+        diagnosisAr.push("ارتفاع الهيموغلوبين (كثرة الحمر أو الجفاف)");
+    }
+    
+    if (wbcRes.status === 'high') {
+        diagnosisEn.push("Leukocytosis (indicates active infection or inflammation)");
+        diagnosisAr.push("ارتفاع خلايا الدم البيضاء (يدل على وجود عدوى أو التهاب)");
+    } else if (wbcRes.status === 'low') {
+        diagnosisEn.push("Leukopenia (weakened immune system)");
+        diagnosisAr.push("انخفاض خلايا الدم البيضاء (ضعف المناعة)");
+    }
+    
+    if (pltRes.status === 'low') {
+        diagnosisEn.push("Thrombocytopenia (increased bleeding risk)");
+        diagnosisAr.push("نقص الصفائح الدموية (زيادة خطر النزيف)");
+    } else if (pltRes.status === 'high') {
+        diagnosisEn.push("Thrombocytosis (increased clotting risk)");
+        diagnosisAr.push("ارتفاع الصفائح الدموية (زيادة خطر التخثر)");
+    }
+    
+    let summaryHTML = '';
+    if (!isAbnormal) {
+        const sumText = (lang === 'ar') ? 'جميع المؤشرات ضمن الحدود الطبيعية.' : 'All parameters are within normal limits.';
+        summaryHTML = `<div class="cbc-result-summary normal">${sumText}</div>`;
+    } else {
+        const sumTitle = (lang === 'ar') ? 'التفسير السريري المتوقع:' : 'Expected Clinical Interpretation:';
+        const diagnoses = (lang === 'ar') ? diagnosisAr : diagnosisEn;
+        summaryHTML = `<div class="cbc-result-summary abnormal">
+            <div style="margin-bottom: 8px;">${sumTitle}</div>
+            <ul style="list-style: none; padding: 0; font-weight: normal; font-size: 14px;">
+                ${diagnoses.map(d => `<li style="margin: 4px 0;">• ${d}</li>`).join('')}
+            </ul>
+        </div>`;
+    }
+    
+    document.getElementById('cbc-results-items').innerHTML = resultsHTML;
+    document.getElementById('cbc-results-summary').innerHTML = summaryHTML;
+    document.getElementById('cbc-results-panel').classList.add('active');
+}
+
+const btn = document.getElementById("langSwitch");
+let lang = localStorage.getItem("lang") || "en";
+
+function applyLang(l){
+    document.body.classList.add("fade");
+
+    setTimeout(()=>{
+        document.querySelectorAll("[data-ar]").forEach(el=>{
+            el.innerHTML = el.getAttribute("data-" + l);
+        });
+
+        document.querySelectorAll('.arabic-block').forEach(function(el){
+            el.style.display = (l === 'ar') ? 'none' : 'block';
+        });
+
+        // RTL support like global apps
+        if(l === "ar"){
+            document.documentElement.dir = "rtl";
+            document.documentElement.lang = "ar";
+        }else{
+            document.documentElement.dir = "ltr";
+            document.documentElement.lang = "en";
+        }
+
+        if(btn) btn.innerText = (l === "ar") ? "EN" : "AR";
+
+        localStorage.setItem("lang", l);
+        
+        // Re-run CBC analyzer if active to refresh language translations
+        const resultsPanel = document.getElementById('cbc-results-panel');
+        if (resultsPanel && resultsPanel.classList.contains('active')) {
+            runCbcAnalysis();
+        }
+
+        document.body.classList.remove("fade");
+    }, 200);
+}
+
+if(btn){
+    btn.onclick = () => {
+        lang = (lang === "ar") ? "en" : "ar";
+        applyLang(lang);
+    };
+}
+
+// Initial apply
+setTimeout(() => { applyLang(lang); }, 0);
+
+</script>
+
+<div class="ecg-bar"></div>
+
+</body>
+</html>
